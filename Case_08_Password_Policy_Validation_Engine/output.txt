@@ -1,0 +1,63 @@
+========================================================================
+PASSWORD POLICY VALIDATION ENGINE
+Gujju Punith Venkat Reddy | 26000509
+========================================================================
+
+------------------------------------------------------------------------
+TEST CASE 1 | passwords checked: 5
+------------------------------------------------------------------------
+
+  Password: College@2026
+  Status  : VALID - all seven rules satisfied
+
+  Password: student123
+  Status  : REJECTED
+     - no capital letter
+     - no special character
+     - contains prohibited text '123'
+
+  Password: Short1!
+  Status  : REJECTED
+     - length is less than 8
+
+  Password: Punith@@Red
+  Status  : REJECTED
+     - no digit
+
+  Password: Strong#Pass9
+  Status  : VALID - all seven rules satisfied
+
+  Summary: 2 valid out of 5 passwords
+
+------------------------------------------------------------------------
+TEST CASE 2 | passwords checked: 5
+------------------------------------------------------------------------
+
+  Password: adminPanel1!
+  Status  : REJECTED
+     - contains prohibited text 'admin'
+
+  Password: Aa1!bbbb
+  Status  : REJECTED
+     - character repeated three times
+
+  Password: NoDigitsHere
+  Status  : REJECTED
+     - no digit
+     - no special character
+
+  Password: 12345678
+  Status  : REJECTED
+     - no capital letter
+     - no small letter
+     - no special character
+     - contains prohibited text '123'
+
+  Password: Vijay@2600
+  Status  : VALID - all seven rules satisfied
+
+  Summary: 1 valid out of 5 passwords
+
+========================================================================
+END OF PASSWORD POLICY CHECK
+========================================================================

@@ -1,0 +1,49 @@
+========================================================================
+MULTI-CURRENCY TRAVEL BUDGET ANALYSIS
+Gujju Punith Venkat Reddy | 26000509
+========================================================================
+
+------------------------------------------------------------------------
+TEST CASE 1 | budget: Rs. 200000
+------------------------------------------------------------------------
+Category       Amount     Curr   Converted Rs.  With fee  
+Flight         600        USD    49920.00       50918.40  
+Hotel          1200       EUR    108600.00      110772.00 
+Food           350        USD    29120.00       29702.40  
+Local travel   18000      INR    18000.00       18360.00  
+  --------------------------------------------
+  Total planned spending (with fees): Rs. 209752.8
+  Result: OVER BUDGET | excess Rs. 9752.8
+  Largest expense category: Hotel - Rs. 110772.0
+  Conversion fee paid: Rs. 4112.8
+
+------------------------------------------------------------------------
+TEST CASE 2 | budget: Rs. 150000
+------------------------------------------------------------------------
+Category       Amount     Curr   Converted Rs.  With fee  
+Flight         420        GBP    44688.00       45581.76  
+Hotel          850        USD    70720.00       72134.40  
+Food           210        EUR    19005.00       19385.10  
+Shopping       30000      INR    30000.00       30600.00  
+  --------------------------------------------
+  Total planned spending (with fees): Rs. 167701.26
+  Result: OVER BUDGET | excess Rs. 17701.26
+  Largest expense category: Hotel - Rs. 72134.4
+  Conversion fee paid: Rs. 3288.26
+
+------------------------------------------------------------------------
+TEST CASE 3 | budget: Rs. 120000
+------------------------------------------------------------------------
+Category       Amount     Curr   Converted Rs.  With fee  
+Flight         300        USD    24960.00       25459.20  
+Hotel          500        EUR    45250.00       46155.00  
+Food           9000       INR    9000.00        9180.00   
+  --------------------------------------------
+  Total planned spending (with fees): Rs. 80794.2
+  Result: WITHIN BUDGET | balance Rs. 39205.8
+  Largest expense category: Hotel - Rs. 46155.0
+  Conversion fee paid: Rs. 1584.2
+
+========================================================================
+END OF TRAVEL BUDGET REPORT
+========================================================================

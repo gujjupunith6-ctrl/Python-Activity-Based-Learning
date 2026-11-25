@@ -1,0 +1,34 @@
+========================================================================
+RAILWAY FARE AND RESERVATION CALCULATOR
+Gujju Punith Venkat Reddy | 26000509
+========================================================================
+
+------------------------------------------------------------------------
+TEST CASE 1 | passengers: 4
+------------------------------------------------------------------------
+Name       Age   Class Km      Base fare    Concession Payable     
+Ananya     10    SL    240     132.00       66.00      106.00      
+           Reservation Rs. 40 | cancellation in 72 hrs -> penalty Rs. 5.3 | refund Rs. 100.7
+Bharath    35    3A    620     892.80       0.00       952.80      
+           Reservation Rs. 60 | cancellation in 20 hrs -> penalty Rs. 238.2 | refund Rs. 714.6
+Chandra    65    2A    150     297.00       89.10      287.90      
+           Reservation Rs. 80 | cancellation in 60 hrs -> penalty Rs. 14.39 | refund Rs. 273.5
+Deepa      28    1A    850     3060.00      0.00       3160.00     
+           Reservation Rs. 100 | cancellation in 6 hrs -> penalty Rs. 1580.0 | refund Rs. 1580.0
+Total fare collected: Rs. 4506.7
+Total cancellation penalty retained: Rs. 1837.89
+
+------------------------------------------------------------------------
+TEST CASE 2 | passengers: 2
+------------------------------------------------------------------------
+Name       Age   Class Km      Base fare    Concession Payable     
+Eswar      8     SL    90      45.00        22.50      62.50       
+           Reservation Rs. 40 | cancellation in 50 hrs -> penalty Rs. 3.12 | refund Rs. 59.38
+Fathima    42    3A    430     567.60       0.00       627.60      
+           Reservation Rs. 60 | cancellation in 30 hrs -> penalty Rs. 156.9 | refund Rs. 470.7
+Total fare collected: Rs. 690.1
+Total cancellation penalty retained: Rs. 160.03
+
+========================================================================
+END OF RAILWAY FARE REPORT
+========================================================================

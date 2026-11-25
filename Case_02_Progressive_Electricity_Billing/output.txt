@@ -1,0 +1,41 @@
+========================================================================
+PROGRESSIVE ELECTRICITY BILLING
+Gujju Punith Venkat Reddy | 26000509
+========================================================================
+
+------------------------------------------------------------------------
+TEST CASE 1 | household: Reddy family
+------------------------------------------------------------------------
+Month  Units    Energy charge  Fixed      Surcharge  Net bill  
+Jan    120      400.00         50         0.00       450.00    
+Feb    145      525.00         50         0.00       575.00    
+       ALERT: bill increased by 27.8 % from Jan - unusual increase
+Mar    260      1220.00        50         0.00       1270.00   
+       ALERT: bill increased by 120.9 % from Feb - unusual increase
+Apr    410      2290.00        50         114.50     2454.50   
+       ALERT: bill increased by 93.3 % from Mar - unusual increase
+Total bill for the period: Rs. 4749.5
+
+------------------------------------------------------------------------
+TEST CASE 2 | household: Sharma family
+------------------------------------------------------------------------
+Month  Units    Energy charge  Fixed      Surcharge  Net bill  
+Jun    85       255.00         50         0.00       255.00    
+Jul    92       276.00         50         0.00       276.00    
+Aug    150      550.00         50         0.00       600.00    
+       ALERT: bill increased by 117.4 % from Jul - unusual increase
+Total bill for the period: Rs. 1131
+
+------------------------------------------------------------------------
+TEST CASE 3 | household: Naidu family
+------------------------------------------------------------------------
+Month  Units    Energy charge  Fixed      Surcharge  Net bill  
+Oct    320      1640.00        50         82.00      1772.00   
+Nov    305      1535.00        50         76.75      1661.75   
+Dec    480      2920.00        50         146.00     3116.00   
+       ALERT: bill increased by 87.5 % from Nov - unusual increase
+Total bill for the period: Rs. 6549.75
+
+========================================================================
+END OF ELECTRICITY BILL REPORT
+========================================================================

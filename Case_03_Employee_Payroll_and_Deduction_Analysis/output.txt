@@ -1,0 +1,87 @@
+========================================================================
+EMPLOYEE PAYROLL AND DEDUCTION ANALYSIS
+Gujju Punith Venkat Reddy | 26000509
+========================================================================
+
+------------------------------------------------------------------------
+TEST CASE 1 | employees: 3
+------------------------------------------------------------------------
+
+  Salary statement for Ramesh
+  --------------------------------------------
+  Basic pay                  30000.00
+  Allowance                   4500.00
+  Overtime (10 hrs)           1200.00
+  Incentive                   2000.00
+  GROSS SALARY               37700.00
+  --------------------------------------------
+  Provident fund (12%)        3600.00
+  Income tax                   635.00
+  TOTAL DEDUCTION             4235.00
+  NET SALARY                 33465.00
+
+  Salary statement for Suresh
+  --------------------------------------------
+  Basic pay                  22000.00
+  Allowance                   3000.00
+  Overtime (0 hrs)               0.00
+  Incentive                   1000.00
+  GROSS SALARY               26000.00
+  --------------------------------------------
+  Provident fund (12%)        2640.00
+  Income tax                    50.00
+  TOTAL DEDUCTION             2690.00
+  NET SALARY                 23310.00
+
+  Salary statement for Anitha
+  --------------------------------------------
+  Basic pay                  48000.00
+  Allowance                   7000.00
+  Overtime (18 hrs)           2160.00
+  Incentive                   5000.00
+  GROSS SALARY               62160.00
+  --------------------------------------------
+  Provident fund (12%)        5760.00
+  Income tax                  3074.00
+  TOTAL DEDUCTION             8834.00
+  NET SALARY                 53326.00
+
+  Summary: total net payroll = Rs. 110101.0 | highest take-home = Anitha
+  Average net salary = Rs. 36700.33
+
+------------------------------------------------------------------------
+TEST CASE 2 | employees: 2
+------------------------------------------------------------------------
+
+  Salary statement for Kavya
+  --------------------------------------------
+  Basic pay                  60000.00
+  Allowance                   9000.00
+  Overtime (20 hrs)           2400.00
+  Incentive                   8000.00
+  GROSS SALARY               79400.00
+  --------------------------------------------
+  Provident fund (12%)        7200.00
+  Income tax                  5660.00
+  TOTAL DEDUCTION            12860.00
+  NET SALARY                 66540.00
+
+  Salary statement for Mahesh
+  --------------------------------------------
+  Basic pay                  18000.00
+  Allowance                   2000.00
+  Overtime (5 hrs)             600.00
+  Incentive                      0.00
+  GROSS SALARY               20600.00
+  --------------------------------------------
+  Provident fund (12%)        2160.00
+  Income tax                     0.00
+  TOTAL DEDUCTION             2160.00
+  NET SALARY                 18440.00
+
+  Summary: total net payroll = Rs. 84980.0 | highest take-home = Kavya
+  Average net salary = Rs. 42490.0
+
+========================================================================
+END OF PAYROLL REPORT
+========================================================================

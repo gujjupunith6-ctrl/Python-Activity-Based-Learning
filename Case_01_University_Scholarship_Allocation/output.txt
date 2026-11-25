@@ -1,0 +1,44 @@
+========================================================================
+UNIVERSITY SCHOLARSHIP ALLOCATION
+Gujju Punith Venkat Reddy | 26000509
+========================================================================
+
+------------------------------------------------------------------------
+TEST CASE 1 | applicants: 6 | quota: 4
+------------------------------------------------------------------------
+Eligible applicants (ranked):
+Rank Name         Aggregate  Attendance Lowest sub   Amount    
+1    Ravi         93         94%        76            50000  SELECTED
+2    Aarav        91         94%        78            50000  SELECTED
+3    Diya         88         89%        61            40000  SELECTED
+4    Karan        76         84%        57            20000  SELECTED
+Rejected applications:
+  Meera - subject minimum below 55
+  Sita - aggregate below 75
+Selected: 4  Total scholarship: Rs. 160000
+
+------------------------------------------------------------------------
+TEST CASE 2 | applicants: 4 | quota: 2
+------------------------------------------------------------------------
+Eligible applicants (ranked):
+Rank Name         Aggregate  Attendance Lowest sub   Amount    
+1    Vikram       86         88%        72            40000  SELECTED
+2    Nisha        86         88%        58            40000  SELECTED
+Rejected applications:
+  Anil - attendance below 80
+  Priya - income above 500000
+Selected: 2  Total scholarship: Rs. 80000
+
+------------------------------------------------------------------------
+TEST CASE 3 | applicants: 2 | quota: 1
+------------------------------------------------------------------------
+Eligible applicants (ranked):
+Rank Name         Aggregate  Attendance Lowest sub   Amount    
+1    Lakshmi      79         85%        56            20000  SELECTED
+Rejected applications:
+  Rahul - aggregate below 75
+Selected: 1  Total scholarship: Rs. 20000
+
+========================================================================
+END OF SCHOLARSHIP REPORT
+========================================================================

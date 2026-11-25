@@ -1,0 +1,71 @@
+========================================================================
+STUDENT MARKS MATRIX ANALYSIS
+Gujju Punith Venkat Reddy | 26000509
+========================================================================
+
+------------------------------------------------------------------------
+TEST CASE 1 | students: 4 | subjects: 5
+------------------------------------------------------------------------
+Student   Maths      Physics    Chemistry  English    Computer   Total    Average  Result  
+Aarav     92         88         76         81         95         432      86.40    PASS    
+Diya      78         65         72         88         84         387      77.40    PASS    
+Karan     55         42         39         61         70         267      53.40    FAIL    
+Meera     35         58         62         75         80         310      62.00    FAIL    
+
+Subject-wise averages:
+  Maths        total   260  average  65.00
+  Physics      total   253  average  63.25
+  Chemistry    total   249  average  62.25
+  English      total   305  average  76.25
+  Computer     total   329  average  82.25
+
+Ranking:
+  1. Aarav      total 432
+  2. Diya       total 387
+  3. Meera      total 310
+  4. Karan      total 267
+No subject has an average below 60
+
+------------------------------------------------------------------------
+TEST CASE 2 | students: 3 | subjects: 5
+------------------------------------------------------------------------
+Student   Maths      Physics    Chemistry  English    Computer   Total    Average  Result  
+Nisha     88         91         85         79         90         433      86.60    PASS    
+Rahul     35         38         40         52         45         210      42.00    FAIL    
+Sita      55         60         58         62         65         300      60.00    PASS    
+
+Subject-wise averages:
+  Maths        total   178  average  59.33  <-- low average
+  Physics      total   189  average  63.00
+  Chemistry    total   183  average  61.00
+  English      total   193  average  64.33
+  Computer     total   200  average  66.67
+
+Ranking:
+  1. Nisha      total 433
+  2. Sita       total 300
+  3. Rahul      total 210
+Subjects needing attention: Maths
+
+------------------------------------------------------------------------
+TEST CASE 3 | students: 2 | subjects: 5
+------------------------------------------------------------------------
+Student   Maths      Physics    Chemistry  English    Computer   Total    Average  Result  
+Vikram    30         45         40         55         60         230      46.00    FAIL    
+Anitha    95         93         89         92         97         466      93.20    PASS    
+
+Subject-wise averages:
+  Maths        total   125  average  62.50
+  Physics      total   138  average  69.00
+  Chemistry    total   129  average  64.50
+  English      total   147  average  73.50
+  Computer     total   157  average  78.50
+
+Ranking:
+  1. Anitha     total 466
+  2. Vikram     total 230
+No subject has an average below 60
+
+========================================================================
+END OF MARKS MATRIX REPORT
+========================================================================

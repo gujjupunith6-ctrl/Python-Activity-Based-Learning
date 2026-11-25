@@ -1,0 +1,72 @@
+========================================================================
+TUPLE-BASED COURSE REGISTRATION VALIDATION
+Gujju Punith Venkat Reddy | 26000509
+========================================================================
+
+------------------------------------------------------------------------
+TEST CASE 1 | records: 6
+------------------------------------------------------------------------
+
+  Student: Aarav | roll: 260001
+  Courses: ('CS101', 'MA101', 'EN101')
+  Status : VALID
+
+  Student: Diya | roll: 260002
+  Courses: ('CS101', 'EC101', 'PH101')
+  Status : INVALID
+     - banned combination CS101 + EC101
+
+  Student: Karan | roll: 260001
+  Courses: ('CS102', 'ST101')
+  Status : INVALID
+     - roll number already registered
+
+  Student: Meera | roll: 260004
+  Courses: ('CS101', 'CS101', 'MA101')
+  Status : INVALID
+     - duplicate course CS101
+
+  Student: Ravi | roll: 260005
+  Courses: ('CS999', 'PH101')
+  Status : INVALID
+     - unknown course CS999
+
+  Student: Sita | roll: 260006
+  Courses: ('EC101',)
+  Status : INVALID
+     - fewer than two courses
+
+  Valid registrations: 1
+     Aarav - 260001 - ('CS101', 'MA101', 'EN101')
+  Invalid registrations: 5 - Diya, Karan, Meera, Ravi, Sita
+
+------------------------------------------------------------------------
+TEST CASE 2 | records: 4
+------------------------------------------------------------------------
+
+  Student: Nisha | roll: 260101
+  Courses: ('MA101', 'ST101', 'EN101')
+  Status : INVALID
+     - banned combination MA101 + ST101
+
+  Student: Vikram | roll: 260102
+  Courses: ('CS102', 'PH101')
+  Status : VALID
+
+  Student: Anil | roll: 260103
+  Courses: ()
+  Status : INVALID
+     - fewer than two courses
+
+  Student: Priya | roll: 260104
+  Courses: ('EN101', 'PH101', 'CS101')
+  Status : VALID
+
+  Valid registrations: 2
+     Vikram - 260102 - ('CS102', 'PH101')
+     Priya - 260104 - ('EN101', 'PH101', 'CS101')
+  Invalid registrations: 2 - Nisha, Anil
+
+========================================================================
+END OF REGISTRATION VALIDATION
+========================================================================
